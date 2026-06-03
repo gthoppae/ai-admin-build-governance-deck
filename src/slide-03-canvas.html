@@ -1,0 +1,59 @@
+<style>
+  .s3-note { font-family:var(--font-mono);font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:var(--t3); }
+  .s3-chip { display:inline-flex;align-items:center;gap:8px;border:1px solid var(--brd);border-radius:999px;background:var(--bg2);padding:8px 12px;font-family:var(--font-body);font-size:14px;color:var(--t2);white-space:nowrap; }
+  .s3-chip b { color:var(--t1);font-weight:700; }
+  .s3-num { font-family:var(--font-mono);font-size:11px;letter-spacing:1.5px;color:var(--sf-blue-light); }
+  .s3-arrow { font-family:var(--font-heading);color:var(--sf-blue-light);font-size:34px;line-height:1;align-self:center;opacity:.9; }
+</style>
+<div class="slide" data-section="FIELD PRACTICES">
+  <style>
+    .s3-pipe { display:grid;grid-template-columns:1fr 56px 1fr 56px 1fr;gap:14px;align-items:stretch;margin-top:30px; }
+    .s3-stage { border:1px solid var(--brd);border-radius:28px;background:linear-gradient(180deg,var(--bg2),rgba(17,24,39,.72));padding:26px;min-height:360px;position:relative;overflow:hidden;box-shadow:0 16px 44px rgba(0,0,0,.10); }
+    .s3-stage::before { content:'';position:absolute;right:-44px;top:-44px;width:142px;height:142px;border-radius:50%;background:rgba(27,150,255,.10); }
+    .s3-stage h3 { color:var(--t1);font-size:27px;margin:8px 0 8px; }
+    .s3-stage p { color:var(--t2);font-size:15px;line-height:1.45;margin-bottom:18px; }
+    .s3-stage-icon { width:68px;height:68px;border-radius:22px;border:1px solid rgba(27,150,255,.38);background:rgba(1,118,211,.10);display:flex;align-items:center;justify-content:center;font-size:31px; }
+    .s3-chip-row { display:flex;flex-direction:column;gap:10px;position:relative;z-index:1; }
+    .s3-stage.hot { border-color:rgba(27,150,255,.5);box-shadow:0 0 0 1px rgba(27,150,255,.15) inset; }
+    .s3-rail { margin-top:20px;border-radius:18px;border:1px solid rgba(27,150,255,.28);background:rgba(1,118,211,.07);padding:16px 20px;display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:14px;align-items:center;text-align:center; }
+    .s3-rail strong { color:var(--t1); }
+  </style>
+  <div class="sn ai d1">FIELD PRACTICES</div>
+  <h2 class="ai d2">A simpler mental model: <span class="a">feed, constrain, verify</span></h2>
+  <div class="s3-pipe ai d3">
+    <div class="s3-stage">
+      <div class="s3-stage-icon">🎙️</div>
+      <div class="s3-note">Feed the agent</div>
+      <h3>Give context</h3>
+      <p>Better context creates better architecture decisions.</p>
+      <div class="s3-chip-row">
+        <div class="s3-chip"><span class="s3-num">01</span><b>Dictate</b> — explain the why</div>
+        <div class="s3-chip"><span class="s3-num">07</span><b>Slack MCP</b> — pull team memory</div>
+      </div>
+    </div>
+    <div class="s3-arrow">→</div>
+    <div class="s3-stage hot">
+      <div class="s3-stage-icon">🧭</div>
+      <div class="s3-note">Constrain the work</div>
+      <h3>Create guardrails</h3>
+      <p>Scope the agent so work is repeatable and safe.</p>
+      <div class="s3-chip-row">
+        <div class="s3-chip"><span class="s3-num">05</span><b>Skills</b> — reusable policy</div>
+        <div class="s3-chip"><span class="s3-num">03</span><b>One feature</b> — one owner</div>
+        <div class="s3-chip"><span class="s3-num">04</span><b>Handoff</b> — reset context</div>
+      </div>
+    </div>
+    <div class="s3-arrow">→</div>
+    <div class="s3-stage">
+      <div class="s3-stage-icon">✅</div>
+      <div class="s3-note">Verify reality</div>
+      <h3>Close the loop</h3>
+      <p>Planning is a hypothesis until the org proves it.</p>
+      <div class="s3-chip-row">
+        <div class="s3-chip"><span class="s3-num">06</span><b>High-effort plan</b> — think first</div>
+        <div class="s3-chip"><span class="s3-num">02</span><b>Browser truth</b> — prove UI</div>
+      </div>
+    </div>
+  </div>
+  <div class="s3-rail ai d4"><strong>Context</strong><span class="s3-arrow">+</span><strong>Boundaries</strong><span class="s3-arrow">+</span><strong>Validation = governed delivery</strong></div>
+</div>
